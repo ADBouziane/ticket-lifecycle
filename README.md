@@ -37,9 +37,9 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
 - **Escalation:** Ticket assigned to Joe (SysAdmins).  
 - **Resolution:** Joe documents troubleshooting, updates ticket, and resolves issue.  
 
-<p><img src="images/ticket1a.png" width="80%" alt="Ticket created by Lisa (placeholder)"/></p>  
-<p><img src="images/ticket1b.png" width="80%" alt="Agent Sam triages ticket (placeholder)"/></p>  
-<p><img src="images/ticket1c.png" width="80%" alt="Escalated to Joe and resolved (placeholder)"/></p>  
+<p><img src="images/1.1.png" width="80%" alt="Ticket created by Lisa (placeholder)"/></p>  
+<p><img src="images/1.2.png" width="80%" alt="Agent Sam triages ticket (placeholder)"/></p>  
+<p><img src="images/1.3.png" width="80%" alt="Escalated to Joe and resolved (placeholder)"/></p>  
 <br />
 
 ---
@@ -52,9 +52,9 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
   - Department → **Support**  
 - **Resolution:** Sam uses internal notes for troubleshooting, applies fix (restart), documents solution, and resolves ticket.  
 
-<p><img src="images/ticket2a.png" width="80%" alt="Ticket created by Ema (placeholder)"/></p>  
-<p><img src="images/ticket2b.png" width="80%" alt="Agent Sam triages and sets SLA (placeholder)"/></p>  
-<p><img src="images/ticket2c.png" width="80%" alt="Ticket resolved and documented (placeholder)"/></p>  
+<p><img src="images/2.1.png" width="80%" alt="Ticket created by Ema (placeholder)"/></p>  
+<p><img src="images/2.2.png" width="80%" alt="Agent Sam triages and sets SLA (placeholder)"/></p>  
+<p><img src="images/2.3.png" width="80%" alt="Ticket resolved and documented (placeholder)"/></p>  
 <br />
 
 ---
@@ -65,10 +65,17 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
 - Troubleshoots issue, identifies faulty charger, replaces hardware.  
 - **Resolution:** Documents fix, communicates update, closes ticket.  
 
-<p><img src="images/ticket3a.png" width="80%" alt="Ticket created by Lisa (placeholder)"/></p>  
-<p><img src="images/ticket3b.png" width="80%" alt="Agent Sam triages CFO ticket (placeholder)"/></p>  
-<p><img src="images/ticket3c.png" width="80%" alt="Resolved and documented (placeholder)"/></p>  
+<p><img src="images/3.1.png" width="80%" alt="Ticket created by Lisa (placeholder)"/></p>  
+<p><img src="images/3.2.png" width="80%" alt="Agent Sam triages CFO ticket (placeholder)"/></p>  
+<p><img src="images/3.3.png" width="80%" alt="Resolved and documented (placeholder)"/></p>  
 <br />
+
+## All Tickets Closed
+
+<p><img src="images/4.png" width="80%" alt="All tickets closed (placeholder)"/></p>  
+
+And these are all the problems solved — every ticket has been worked to completion and closed in the system.  
+
 
 ---
 
