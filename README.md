@@ -48,7 +48,7 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
 - **End-user:** Ema submits ticket: *“accounting department needs Adobe upgrade, broken”*  
 - **Agent (Sam):** Reviews and clarifies — only 2 users impacted.  
 - Updates ticket:  
-  - SLA → **Sev-B (4hr, 24/7)**  
+  - SLA → **Sev-C (4hr, 24/7)**  
   - Department → **Support**  
 - **Resolution:** Sam uses internal notes for troubleshooting, applies fix (restart), documents solution, and resolves ticket.  
 
