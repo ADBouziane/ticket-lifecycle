@@ -45,14 +45,14 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
 ---
 
 ### 2) Accounting Software Issue
-- **End-user:** Lisa submits ticket: *“accounting department needs Adobe upgrade, broken”*  
+- **End-user:** Ema submits ticket: *“accounting department needs Adobe upgrade, broken”*  
 - **Agent (Sam):** Reviews and clarifies — only 2 users impacted.  
 - Updates ticket:  
   - SLA → **Sev-B (4hr, 24/7)**  
   - Department → **Support**  
 - **Resolution:** Sam uses internal notes for troubleshooting, applies fix (restart), documents solution, and resolves ticket.  
 
-<p><img src="images/ticket2a.png" width="80%" alt="Ticket created by Lisa (placeholder)"/></p>  
+<p><img src="images/ticket2a.png" width="80%" alt="Ticket created by Ema (placeholder)"/></p>  
 <p><img src="images/ticket2b.png" width="80%" alt="Agent Sam triages and sets SLA (placeholder)"/></p>  
 <p><img src="images/ticket2c.png" width="80%" alt="Ticket resolved and documented (placeholder)"/></p>  
 <br />
