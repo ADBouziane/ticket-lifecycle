@@ -9,7 +9,7 @@ Three example tickets were created, escalated, and resolved to simulate real-wor
 ---
 
 ## Video Demonstration
-- [YouTube: osTicket Ticket Lifecycle Examples](https://www.youtube.com)
+- [YouTube: osTicket Ticket Lifecycle Examples](https://youtu.be/o_tktGEfY10)
 
 ---
 
